@@ -1,5 +1,11 @@
+import flet as ft
+import flet_webview as fw
+from dotenv import load_dotenv
+import os
+
+
 def main():
-    print("Hello from weather-app!")
+    pass
 
 
 if __name__ == "__main__":
